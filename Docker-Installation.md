@@ -6,42 +6,38 @@ A docker image is now available for the development version.
 <img src="https://raw.githubusercontent.com/aseracorp/HA_enoceanmqtt/master/.github/images/install_docker.svg" alt="Install Docker" width="75%"/>
 <br/><br/>
 
-Depending on your architecture, you can use:
+Download container-image (multi-arch):
 ```
-docker pull makgitdev/ha_enoceanmqtt_dev-amd64
-```
-or
-```
-docker pull makgitdev/ha_enoceanmqtt_dev-aarch64
-```
-or
-```
-docker pull makgitdev/ha_enoceanmqtt_dev-armhf
+docker pull ghcr.io/aseracorp/ha_enoceanmqtt
 ```
 
-Then:
-- Mount the `/config` volume and your enocean device.
-- Adapt the [enoceanmqtt.conf.sample](https://github.com/aseracorp/HA_enoceanmqtt/blob/develop/docker/enoceanmqtt.conf.sample) file in the `/config` folder to set parameters as well as devices to manage.   
-  See [[Normal Usage]] for more details.
+Example docker command:
+```
+sudo docker run --device=/dev/enocean -v ${PWD}/HA_enoceanmqtt-config:/config ghcr.io/aseracorp/ha_enoceanmqtt
+```
 
 The volume mount has to point to -v /local/path/to/configfile:/config.
 Or pass a docker volume created using the `docker volume create` command.
 
-Example docker command:
-```
-sudo docker run --device=/dev/enocean -v my_docker_volume:/config makgitdev/ha_enoceanmqtt_dev-aarch64
-```
-
-You can also use docker-compose as in the example below (thanks to @wallenium):
+You can also use docker-compose as in the example below:
 ```yaml
-<choose_a_service_name>:
-    container_name: ha_enoceanmqtt_dev
-    image: makgitdev/ha_enoceanmqtt_dev-aarch64
+services:
+  # adapt name to your liking
+  ha_enoceanmqtt:
+    container_name: ha_enoceanmqtt
+    image: ghcr.io/aseracorp/ha_enoceanmqtt
     restart: unless-stopped
     volumes:
-      - ./volumes/ha_enoceanmqtt/config:/config
+      #bind-mount
+      - ${PWD}/HA_enoceanmqtt-config:/config
+      # named Volume
+      #- HA_enoceanmqtt-config:/config
     devices:
-      - /dev/enocean:/dev/enocean
+      # adapt to your device name
+      - /dev/ttyUSB0:/dev/enocean:rwm
+    environment:
+      # Your Timezone, if not set on host, set manually
+      - TZ=${TIMEZONE}
     # This command is not needed if your conf file is located at /config/enoceanmqtt.conf as this is the default location
     command: /config/enoceanmqtt.conf
 ```
@@ -49,3 +45,24 @@ You can also use docker-compose as in the example below (thanks to @wallenium):
 You can also run with below additional options:
 - `--logfile /config/enoceanmqtt.log` to have logs generated to /config/enoceanmqtt.log
 - `--debug` to have debug messages in the log
+
+Adapt [enoceanmqtt.conf](https://github.com/aseracorp/HA_enoceanmqtt/blob/develop/docker/enoceanmqtt.conf.sample) file in the `/config` folder to set parameters as well as devices to manage.   
+  See [[Normal Usage]] for more details.
+
+
+```
+sudo docker exec -it ha_enoceanmqtt vi /config/enoceanmqtt.conf
+```
+Or on the host if u use a bind mount:
+```
+sudo nano ${PWD}/HA_enoceanmqtt/enoceanmqtt.conf
+```
+Or
+```
+sudo vi ${PWD}/HA_enoceanmqtt/enoceanmqtt.conf
+```
+
+Restart container:
+```
+sudo docker restart ha_enoceanmqtt
+```
