@@ -66,3 +66,5 @@ Restart container:
 ```
 sudo docker restart ha_enoceanmqtt
 ```
+
+If you are using Kubernetes, there is also a [Kubernetes template](https://github.com/aseracorp/HA_enoceanmqtt/wiki/Kubernetes).

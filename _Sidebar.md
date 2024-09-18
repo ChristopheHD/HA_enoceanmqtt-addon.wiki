@@ -2,6 +2,7 @@
 - [[Installation]]
   - [[Home Assistant Addon]]
   - [[Docker Installation]]
+  - [[Kubernetes Template]]
   - [[Standalone Installation]]
 - [[Usage]]
   - [[Normal Usage]]
@@ -14,5 +15,3 @@
   - [[Using the NodOn soft button (D2‐03‐0A)]]
 - [[Supported devices]]
 - [[Contributing]]
-
- 
