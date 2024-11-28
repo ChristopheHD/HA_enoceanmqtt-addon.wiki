@@ -1,5 +1,5 @@
 An unchecked box means that the device has not been tested.
-
+# EEP
 <details open><summary>A5 <i>(4BS)</i></summary><blockquote>
   <details><summary>02 <i>(Temperature Sensors)</i></summary><blockquote><ul>
     <li>&#9744; A5-02-01 <i>(Temperature Sensor Range -40°C to 0°C)</i></li>
@@ -50,6 +50,7 @@ An unchecked box means that the device has not been tested.
   </ul></blockquote></details>
   <details><summary>09 <i>(Gas Sensor)</i></summary><blockquote><ul>
     <li>&#9745; A5-09-04</li>
+    <li>&#9745; A5-09-0C</li>
   </ul></blockquote></details>
   <details><summary>10 <i>(Room Operating Panel)</i></summary><blockquote><ul>
     <li>&#9745; A5-10-03</li>
@@ -112,6 +113,9 @@ In case of these drives, that would require the Remote Management and Remote Com
 Workaround: define a virtual button and pair it directly to the drive. That way you will be able to open and close your shutters via Home Assistant.
     </blockquote></details></li>
   </ul></blockquote></details>
+  <details><summary>06 <i>(Multisensor Window / Door Handle and Sensors)</i></summary><blockquote><ul>
+    <li>&#9745; D2-06-01</li>
+  </ul></blockquote></details>
   <details><summary>14 <i>(Multi Function Sensors)</i></summary><blockquote><ul>
     <li>&#9745; D2-14-30</li>
   </ul></blockquote></details>
@@ -137,11 +141,29 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
   <details><summary>04 <i>(Position Switch, Home and Office Application)</i></summary><blockquote><ul>
     <li>&#9744; F6-04-01</li>
   </ul></blockquote></details>
+  <details><summary>05 <i>(Detectors)</i></summary><blockquote><ul>
+    <li>&#9745; F6-05-01</li>
+  </ul></blockquote></details>
   <details><summary>10 <i>(Mechanical Handle)</i></summary><blockquote><ul>
     <li>&#9745; F6-10-00</li>
   </ul></blockquote></details>
 </blockquote></details>
 
 For devices not yet supported, only the RSSI sensor is created in Home Assistant.  
+# Models
+<details open><summary>eltako</summary><blockquote>
+  <ul>  
+    <li>&#9744; fdg14</li>
+    <li>&#9745; fhd60sb</li>
+    <li>&#9744; fj62</li>
+    <li>&#9744; fsb14</li> 
+    <li>&#9744; fsb61</li> 
+    <li>&#9744; fsr14</li>
+    <li>&#9744; fsr61</li>
+    <li>&#9744; fud14</li>
+    <li>&#9744; fud61</li>
+    <li>&#9744; tf61j</li>
+    <li>&#9744; tf61l</li>
+  </ul></details>
 
-**Note**: If your device is not supported yet, please feel free to ask me for adding your device through the discussion panel. Or feel free to add it to *__`mapping.yaml`__* and make a pull request (see [adding new devices](https://github.com/aseracorp/HA_enoceanmqtt/wiki/Contributing) for more details).
+**Note**: If your device is not supported yet, please feel free to ask me for adding your device through the discussion panel. Or feel free to add it to *__`mapping.yaml`__* and make a pull request (see [adding new devices](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Contributing) for more details).
