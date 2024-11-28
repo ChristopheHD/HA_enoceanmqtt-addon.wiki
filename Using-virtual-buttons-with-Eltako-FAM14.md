@@ -1,19 +1,19 @@
-**This is from the excellent post by [@tbarbette](https://github.com/tbarbette) in [aseracorp/HA_enoceanmqtt#16](https://github.com/aseracorp/HA_enoceanmqtt/discussions/16) (https://github.com/aseracorp/HA_enoceanmqtt/discussions/16#discussioncomment-6281088).**
+**This is from the excellent post by [@tbarbette](https://github.com/tbarbette) in [mak-gitdev/HA_enoceanmqtt#16](https://github.com/mak-gitdev/HA_enoceanmqtt/discussions/16) (https://github.com/mak-gitdev/HA_enoceanmqtt/discussions/16#discussioncomment-6281088).**
 
 -------
 I've got the exact same setup.
 
 First launch the enoceanmqtt with the default enoceanmqtt.conf correctly configured but don't bother adding buttons or else. The idea is to recover the baseid of your USB300 in the MQTT integration.
 
-![image](https://github.com/aseracorp/HA_enoceanmqtt/assets/248961/8c54334c-b7e1-4baf-b381-6726f6172c1e)
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/248961/8c54334c-b7e1-4baf-b381-6726f6172c1e)
 
 You'll have normally one device, look for that : 
 
-![image](https://github.com/aseracorp/HA_enoceanmqtt/assets/248961/dec602c5-4f70-44e5-a44c-3ebfa6f7fef2)
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/248961/dec602c5-4f70-44e5-a44c-3ebfa6f7fef2)
 
 And get the base id there :
 
-![image](https://github.com/aseracorp/HA_enoceanmqtt/assets/248961/ad4551f6-cd48-439e-8eb5-43e409450710)
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/248961/ad4551f6-cd48-439e-8eb5-43e409450710)
 
 
 Then, with the base ID you can invent some sender IDs to create virtual switch buttons, exactly like the physical ones you probably have.
@@ -31,9 +31,9 @@ virtual = 1
 
 Then, the button will appear in Home Assistant.
 
-![image](https://github.com/aseracorp/HA_enoceanmqtt/assets/248961/6b7ec83c-88b3-4e0f-90e0-79a1b4399836)
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/248961/6b7ec83c-88b3-4e0f-90e0-79a1b4399836)
 
-![image](https://github.com/aseracorp/HA_enoceanmqtt/assets/248961/9ef39654-e3dd-4d30-88d4-ee47f10622ab)
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/248961/9ef39654-e3dd-4d30-88d4-ee47f10622ab)
 
 A0, A1, B0, B1 are basically like pressing the 4 buttons of the physical switches.
 You can start the learning process on your F4SR14-LED like the physical switches, one by one. Yes it's long and painful.
@@ -78,7 +78,7 @@ switch:
 
 And tadaaam :
 
-![image](https://github.com/aseracorp/HA_enoceanmqtt/assets/248961/cf004ce2-3d23-45d6-aee4-9df3c29d48da)
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/248961/cf004ce2-3d23-45d6-aee4-9df3c29d48da)
 
 
 A bit painfull to create 24 relays, but once done it works like a charm :) 
