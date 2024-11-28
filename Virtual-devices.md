@@ -20,4 +20,4 @@ virtual = 1
 `sender` is the EnOcean address of the virtual rocker switch. It should be in the range [Base_ID...Base_ID+127].   
 `virtual` is used to indicate that this is a virtual device so that it is mapped to control entities (switch, button, select, etc.) instead of status entities (binary_sensor, sensor, etc.).  
 
-Visit [Finding your EnOcean transceiver Base ID](https://github.com/aseracorp/HA_enoceanmqtt/wiki/Finding-your-EnOcean-transceiver-Base-ID) to know how to retrieve your EnOcean transceiver's Base ID.
+Visit [Finding your EnOcean transceiver Base ID](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Finding-your-EnOcean-transceiver-Base-ID) to know how to retrieve your EnOcean transceiver's Base ID.
