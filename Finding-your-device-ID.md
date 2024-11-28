@@ -2,8 +2,8 @@ Your device ID should be indicated on your device.
 
 <p float="left">
   <img src="https://user-images.githubusercontent.com/73297795/201653422-f5cb246b-15e1-459e-a05f-9f662098d179.png" alt="image" width="33%"/>
-  <img src="https://github.com/aseracorp/HA_enoceanmqtt/assets/73297795/04eef956-5a98-4ad4-9bb3-3df977cd3290" alt="image" width="33%"/>
-  <img src="https://github.com/aseracorp/HA_enoceanmqtt/assets/73297795/5f2c1670-cb77-487d-80a0-e48c50ffd5f9" alt="image" width="33%"/>
+  <img src="https://github.com/mak-gitdev/HA_enoceanmqtt/assets/73297795/04eef956-5a98-4ad4-9bb3-3df977cd3290" alt="image" width="33%"/>
+  <img src="https://github.com/mak-gitdev/HA_enoceanmqtt/assets/73297795/5f2c1670-cb77-487d-80a0-e48c50ffd5f9" alt="image" width="33%"/>
 </p>
 
 But no panic if you can't find it on your device, you can use HA_enoceanmqtt to find it.
