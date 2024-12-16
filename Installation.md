@@ -11,17 +11,14 @@ Or simply click the **Add Add-on repository** button below and follow the instru
 <!-- [![](https://my.home-assistant.io/badges/supervisor_addon.svg)](https://my.home-assistant.io/redirect/supervisor_addon/?addon=ha_enoceanmqtt_dev)-->
 
 1. Click on **Configuration**
-    - If you already have a previous valid configuration, click **⋮ → Edit as YAML** and paste your previously saved configuration. Otherwise, follow the instructions below.
+    - Select the serial interface of your EnOcean transceiver in the list of detected serial ports.
+    - If you want to connect to your EnOcean key via TCP, select an unused serial port and fill in the TCP connection information in the second field.
     - To define the device to manage, adapt the [`addon/enoceanmqtt.devices.sample`](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/blob/master/addon-dev/enoceanmqtt.devices.sample) and put it to your Home Assistant **/config** directory. You can use the Home Assistant **File Editor**.  
       See [[Normal Usage]] for more details.
     - Indicate the location of this device file under the **device_file** entry.
     - Leave empty the **mapping_file** entry to use the default mapping file. If you want to use a custom mapping file, indicate the location of your mapping file. This can be useful for people wanting to add support for new devices or customize the existing ones. Refer to this [wiki page](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Using-custom-mapping.yaml-and-or-EEP.xml-file%28s%29) for more details.
     - Leave empty the **eep_file** entry to use the default EEP.xml file. If you want to use a custom EEP.xml file, indicate the location of your EEP.xml file. This can be useful for people wanting to add support for new devices not yet supported by the Python EnOcean library. Refer to this [wiki page](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Using-custom-mapping.yaml-and-or-EEP.xml-file%28s%29) for more details.
     - Indicate your preferred location for the log file under the **log_file** entry. It shall be in your Home Assistant **/config** directory.
-    - Select the serial interface of your EnOcean transceiver in the list of detected serial ports. When using yaml configuration, the format is for example:
-        ```yaml
-        enocean_port: /dev/ttyUSB0
-        ```
     - If you are **not** using the Mosquitto broker addon, fill in your MQTT details. Otherwise, leave empty the MQTT broker configuration. The format is for example:
         ```yaml
         host: localhost
