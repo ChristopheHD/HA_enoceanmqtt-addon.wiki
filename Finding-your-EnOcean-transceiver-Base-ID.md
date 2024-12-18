@@ -1,4 +1,4 @@
-Your EnOcean Base ID is reported in the MQTT integration on the ENOCEANMQTT device.<br></br>
+Your EnOcean Base ID is reported in the MQTT integration on the ENOCEANMQTT device after starting the addon.<br></br>
 <br></br>
 Go to <b>Settings</b> &rarr; <b>Devices & Services</b> &rarr; Under <b>Mosquitto Broker</b> click on <b>xx devices</b> &rarr; <b>ENOCEANMQTT</b>
 <br></br>
