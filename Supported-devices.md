@@ -1,4 +1,5 @@
 An unchecked box means that the device has not been tested.
+For devices not yet supported, only the RSSI sensor is created in Home Assistant.  
 # EEP
 <details open><summary>A5 <i>(4BS)</i></summary><blockquote>
   <details><summary>02 <i>(Temperature Sensors)</i></summary><blockquote><ul>
@@ -151,7 +152,6 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
   </ul></blockquote></details>
 </blockquote></details>
 
-For devices not yet supported, only the RSSI sensor is created in Home Assistant.  
 # Models
 <details open><summary>eltako</summary><blockquote>
   <ul>  
