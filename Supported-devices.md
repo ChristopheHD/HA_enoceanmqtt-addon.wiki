@@ -82,6 +82,7 @@ An unchecked box means that the device has not been tested.
     <li>&#9744; A5-20-06 </li>
   </ul></blockquote></details>
   <details><summary>30 <i>(Digital Input)</i></summary><blockquote><ul>
+    <li>&#9744; A5-30-02</li>
     <li>&#9745; A5-30-03</li>
     <li>&#9745; A5-30-04</li>
   </ul></blockquote></details>
@@ -114,7 +115,8 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
     </blockquote></details></li>
   </ul></blockquote></details>
   <details><summary>06 <i>(Multisensor Window / Door Handle and Sensors)</i></summary><blockquote><ul>
-    <li>&#9745; D2-06-01</li>
+    <li>&#9745; D2-06-01 (following sensors have not been tested : diagnostic, configuration, illumination, motion, protection plus alarm)
+</li>
   </ul></blockquote></details>
   <details><summary>14 <i>(Multi Function Sensors)</i></summary><blockquote><ul>
     <li>&#9745; D2-14-30</li>
@@ -142,7 +144,7 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
     <li>&#9744; F6-04-01</li>
   </ul></blockquote></details>
   <details><summary>05 <i>(Detectors)</i></summary><blockquote><ul>
-    <li>&#9745; F6-05-01</li>
+    <li>&#9745; F6-05-01 (known bugs : HA automation is triggered at each restart)</li>
   </ul></blockquote></details>
   <details><summary>10 <i>(Mechanical Handle)</i></summary><blockquote><ul>
     <li>&#9745; F6-10-00</li>
