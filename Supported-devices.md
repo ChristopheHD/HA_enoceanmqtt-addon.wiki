@@ -99,6 +99,7 @@ For devices not yet supported, only the RSSI sensor is created in Home Assistant
     <li>&#9744; D2-01-0D</li>
     <li>&#9745; D2-01-0E</li>
     <li>&#9745; D2-01-0F</li>
+    <li>&#9744; D2-01-11</li>
     <li>&#9745; D2-01-12</li>
   </ul></blockquote></details>
   <details><summary>03 <i>(Light, Switching + Blind Control)</i></summary><blockquote><ul>
