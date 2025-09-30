@@ -122,6 +122,7 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
   </ul></blockquote></details>
   <details><summary>14 <i>(Multi Function Sensors)</i></summary><blockquote><ul>
     <li>&#9745; D2-14-30</li>
+    <li>&#9745; D2-14-41</li>
   </ul></blockquote></details>
   <details><summary>50 <i>(Heat Recovery Ventilation)</i></summary><blockquote><ul>
     <li>&#9745; D2-50-00</li>
