@@ -40,12 +40,3 @@ Or simply click the **Add Add-on repository** button below and follow the instru
     - **Tip:** it is possible to refer to variables in the Home Assistant `secrets.yaml` file by using e.g. `pwd: '!secret mqtt_pwd'`
 1. Start the addon by going to **Info** and click **Start**
 1. Wait till HA_enoceanmqtt starts and press **Log** to verify HA_enoceanmqtt started correctly.
-
-# Versions
-The addon version follow the versions of HA_enoceanmqtt.  
-The format is: \<HA_enoceanmqtt version\>-\<addon iteration\> where HA_enoceanmqtt version format is: \<major\>.\<minor\>.\<dev iteration\>  
-Example:  
-0.2-1   = first addon iteration for version 0.2 of HA_enoceanmqtt (stable version)  
-0.2.2-1 = first addon iteration for version 0.2.2 of HA_enoceanmqtt (dev version, second iteration from stable version 0.2)  
-
-**Note**: `x.y.0` and `-0` are omitted.
