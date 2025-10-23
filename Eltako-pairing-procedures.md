@@ -42,7 +42,7 @@ sender = 0xFFXXXXXX # base id of your EnOcean transceiver + unique offset
 5. Set the FSB61 rotary switches back to your required working configuration.
 6. Set `shut_time` to the time in seconds (adjustable by steps of 100 ms) necessary to move the cover from TOP position to BOTTOM position.
 7. That's it.
-# FUD61
+# FUD61 and FLD61
 ```
 [myFUD61]
 address = 0xYYYYYYYY # address of your FUD61
