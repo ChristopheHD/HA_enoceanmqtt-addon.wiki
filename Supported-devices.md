@@ -160,13 +160,14 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
     <li>&#9744; fdg14</li>
     <li>&#9745; fhd60sb</li>
     <li>&#9744; fj62</li>
+    <li>&#9745; fld61</li>
     <li>&#9744; fr62</li>
     <li>&#9744; fsb14</li> 
     <li>&#9744; fsb61</li> 
     <li>&#9744; fsr14</li>
     <li>&#9745; fsr61</li>
     <li>&#9745; fttb</li>
-    <li>&#9744; fud14</li>
+    <li>&#9745; fud14</li>
     <li>&#9745; fud61</li>
     <li>&#9745; tf100l</li>
     <li>&#9744; tf61j</li>
