@@ -157,6 +157,7 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
 # Models
 <details open><summary>eltako</summary><blockquote>
   <ul>  
+    <li>&#9744; fbh55esb</li>
     <li>&#9744; fdg14</li>
     <li>&#9745; fhd60sb</li>
     <li>&#9744; fj62</li>
