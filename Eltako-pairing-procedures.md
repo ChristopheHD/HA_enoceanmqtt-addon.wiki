@@ -65,3 +65,14 @@ address = 0xYYYYYYYY # address of you FSR14
 sender  = 0xFFXXXXXX # unique id of the usb300 + offset
 model = eltako/fsr14
 ```
+# FUTH65D, FUTH55D and FUTH55ED
+FUTHXD devices provides 2 services : heating and hygrostat. Both services are provided by different Enocean addresses and therefore are seen as 2 separate devices in HA. Both services requires separate teachin (please refer to Eltako user manual to initiate pairing procedure on the device). It is not possible to set the humidity treshold.
+```
+[myFUTH_heating]
+address = 0xYYYYYYYY # base-ID of the device + 01
+model = eltako/futh65d
+
+[myFUTH_hygrostat]
+address = 0xYYYYYYYY # base-ID of the device + 12
+model = eltako/futh65d
+```
