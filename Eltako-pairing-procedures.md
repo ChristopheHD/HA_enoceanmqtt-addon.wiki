@@ -70,9 +70,9 @@ FUTHXD devices provides 2 services : heating and hygrostat. Both services are pr
 ```
 [myFUTH_heating]
 address = 0xYYYYYYYY # base-ID of the device + 01
-model = eltako/futh65d
+model = eltako/futh65d_heating
 
 [myFUTH_hygrostat]
 address = 0xYYYYYYYY # base-ID of the device + 12
-model = eltako/futh65d
+model = eltako/futh65d_hygro
 ```
