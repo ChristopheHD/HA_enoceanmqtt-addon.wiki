@@ -76,4 +76,3 @@ model = eltako/futh65d_heating
 address = 0xYYYYYYYY # base-ID of the device + 12
 model = eltako/futh65d_hygro
 ```
-Setpoint temperature is taken into account by the FUTH model +/- 3°C compared to actual setpoint. If you want the FUTH to take the exact value, you have to push the button "priority_temperature" after each setpoint change.
