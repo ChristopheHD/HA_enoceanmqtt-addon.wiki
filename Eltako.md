@@ -76,3 +76,5 @@ model = eltako/futh65d_heating
 address = 0xYYYYYYYY # base-ID of the device + 12
 model = eltako/futh65d_hygro
 ```
+# FAM14
+Follow this procedure to create virtual buttons: https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Using-virtual-buttons-with-Eltako-FAM14
