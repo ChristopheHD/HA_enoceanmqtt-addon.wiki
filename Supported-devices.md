@@ -183,5 +183,9 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
   <ul>  
     <li>&#9744; FT</li>
   </ul></details>
+<details open><summary>Nodon</summary><blockquote>
+  <ul>  
+    <li>&#9745; Repeater configuration for all compatible modules</li>
+  </ul></details>
 
 **Note**: If your device is not supported yet, please feel free to ask me for adding your device through the discussion panel. Or feel free to add it to *__`mapping.yaml`__* and make a pull request (see [adding new devices](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Contributing) for more details).
