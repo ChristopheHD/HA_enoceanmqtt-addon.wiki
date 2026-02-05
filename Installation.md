@@ -1,9 +1,9 @@
 # Installation
-1. If you don't have a MQTT broker yet, in Home Assistant go to **Settings → Add-ons → Add-on store** and install the **Mosquitto broker** addon.
-1. Go back to the **Add-on store**, click **⋮ → Repositories**, fill in</br>  **`https://github.com/ChristopheHD/HA_enoceanmqtt-addon`** and click **Add → Close**.   
+1. If you don't have a MQTT broker yet, in Home Assistant go to **Settings → Apps → Install app** and install the **Mosquitto broker** app.
+1. Go back to the **App store**, click **⋮ → Repositories**, fill in</br>  **`https://github.com/ChristopheHD/HA_enoceanmqtt-addon`** and click **Add → Close**.   
 Or simply click the **Add Add-on repository** button below and follow the instructions.   
 [![](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https://github.com/ChristopheHD/HA_enoceanmqtt-addon)
-1. Click on the addon (refresh the web page if the add-on is not displayed), press **Install** and wait until the addon is installed.
+1. Click on the app (refresh the web page if the app is not displayed), press **Install** and wait until the app is installed.
 
 
 # Configuration
@@ -19,7 +19,7 @@ Or simply click the **Add Add-on repository** button below and follow the instru
     - Leave empty the **mapping_file** entry to use the default mapping file. If you want to use a custom mapping file, indicate the location of your mapping file. This can be useful for people wanting to add support for new devices or customize the existing ones. Refer to this [wiki page](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Using-custom-mapping.yaml-and-or-EEP.xml-file%28s%29) for more details.
     - Leave empty the **eep_file** entry to use the default EEP.xml file. If you want to use a custom EEP.xml file, indicate the location of your EEP.xml file. This can be useful for people wanting to add support for new devices not yet supported by the Python EnOcean library. Refer to this [wiki page](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Using-custom-mapping.yaml-and-or-EEP.xml-file%28s%29) for more details.
     - Indicate your preferred location for the log file under the **log_file** entry. It shall be in your Home Assistant **/config** directory.
-    - If you are **not** using the Mosquitto broker addon, fill in your MQTT details. Otherwise, leave empty the MQTT broker configuration. The format is for example:
+    - If you are **not** using the Mosquitto broker app, fill in your MQTT details. Otherwise, leave empty the MQTT broker configuration. The format is for example:
         ```yaml
         host: localhost
         port: '1883'
@@ -38,5 +38,5 @@ Or simply click the **Add Add-on repository** button below and follow the instru
     - Other settings can be kept to their default values.
     - Click **Save**
     - **Tip:** it is possible to refer to variables in the Home Assistant `secrets.yaml` file by using e.g. `pwd: '!secret mqtt_pwd'`
-1. Start the addon by going to **Info** and click **Start**
+1. Start the app by going to **Info** and click **Start**
 1. Wait till HA_enoceanmqtt starts and press **Log** to verify HA_enoceanmqtt started correctly.
