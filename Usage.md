@@ -3,6 +3,4 @@
   - [[Finding your device ID]]
   - [[Finding your EnOcean transceiver Base ID]]
   - [[Virtual devices]]
-  - [[Using virtual buttons with Eltako FAM14]]
   - [[Using custom mapping.yaml and/or EEP.xml file(s)]]
-  - [[Using the NodOn soft button (D2‐03‐0A)]]
