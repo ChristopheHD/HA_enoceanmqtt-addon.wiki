@@ -159,3 +159,13 @@ And tadaaam :
 
 
 A bit painfull to create 24 relays, but once done it works like a charm :) 
+
+# FDH62NP
+Use EEP F6-02-01 to monitor FDH62NP state.
+ˋˋˋ
+[myFDH62NP]
+address = 0xXXXXXXXX
+rorg = 0xF6
+func = 0x02
+type = 0x01
+ˋˋˋ
