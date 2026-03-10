@@ -76,6 +76,14 @@ model = eltako/futh65d_heating
 address = 0xYYYYYYYY # base-ID of the device + 12
 model = eltako/futh65d_hygro
 ```
+You can also follow setpoint and temperature on the base-ID using EEP A5-20-01
+```
+[myFUTH]
+address = 0xYYYYYYYY # base-ID of the device
+rorg    = 0xA5
+func    = 0x20
+type    = 0x01
+```
 # FAM14
 **This is from the excellent post by [@tbarbette](https://github.com/tbarbette) in [mak-gitdev/HA_enoceanmqtt#16](https://github.com/mak-gitdev/HA_enoceanmqtt/discussions/16) (https://github.com/mak-gitdev/HA_enoceanmqtt/discussions/16#discussioncomment-6281088).**
 
