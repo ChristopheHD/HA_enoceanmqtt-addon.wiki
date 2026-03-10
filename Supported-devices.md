@@ -170,6 +170,9 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
     <li>&#9745; fttb</li>
     <li>&#9745; fud14</li>
     <li>&#9745; fud61</li>
+    <li>&#9744; futh65d</li>
+    <li>&#9744; fud55d</li>
+    <li>&#9745; fud55ed</li>
     <li>&#9745; tf100l</li>
     <li>&#9744; tf61d</li>
     <li>&#9744; tf61j</li>
