@@ -66,8 +66,12 @@ sender  = 0xFFXXXXXX # unique id of the usb300 + offset
 model = eltako/fsr14
 ```
 # FUTH65D, FUTH55D and FUTH55ED
-FUTHXD devices provides 2 services : heating and hygrostat. Both services are provided by different Enocean addresses and therefore are seen as 2 separate devices in HA. Both services requires separate teachin (please refer to Eltako user manual to initiate pairing procedure on the device). It is not possible to set the humidity treshold nor the night temperature delta. When setting a setpoint temperature from HA, the FUTH is blocked until 1 hour or if you send a setpoint temperature of 0 from HA.
+FUTHXD devices provides 3 services : control, heating and hygrostat. Both services are provided by different Enocean addresses and therefore are seen as 2 separate devices in HA. Both services requires separate teachin (please refer to Eltako user manual to initiate pairing procedure on the device). It is not possible to set the humidity treshold nor the night temperature delta. When setting a setpoint temperature from HA, the FUTH is blocked until 1 hour or if you send a setpoint temperature of 0 from HA.
 ```
+[myFUTH_control]
+address = 0xYYYYYYYY # base-ID of the device + 01
+model = eltako/futh65d_control
+
 [myFUTH_heating]
 address = 0xYYYYYYYY # base-ID of the device + 01
 model = eltako/futh65d_heating
@@ -75,14 +79,6 @@ model = eltako/futh65d_heating
 [myFUTH_hygrostat]
 address = 0xYYYYYYYY # base-ID of the device + 12
 model = eltako/futh65d_hygro
-```
-You can also follow setpoint and temperature on the base-ID using EEP A5-20-01
-```
-[myFUTH]
-address = 0xYYYYYYYY # base-ID of the device
-rorg    = 0xA5
-func    = 0x20
-type    = 0x01
 ```
 # FAM14
 **This is from the excellent post by [@tbarbette](https://github.com/tbarbette) in [mak-gitdev/HA_enoceanmqtt#16](https://github.com/mak-gitdev/HA_enoceanmqtt/discussions/16) (https://github.com/mak-gitdev/HA_enoceanmqtt/discussions/16#discussioncomment-6281088).**
