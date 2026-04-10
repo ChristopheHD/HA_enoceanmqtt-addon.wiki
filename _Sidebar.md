@@ -10,4 +10,5 @@
 - [[Supported devices]]
   - [[Eltako]]
   - [[Nodon]]
+- [[Troubleshoot]]
 - [[Contributing]]
