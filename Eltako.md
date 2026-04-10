@@ -176,4 +176,4 @@ type = 0x01
 ```
 # FJ62 and TF61J
 Both `eltako/fj62` and `eltako/tf61j` are available.
-Once device is created, shut_time must be set in order the set position command can work correctly.
+Once device is created, `shut_time` entity must be set with the time it took to completly shut the cover. This is mandatory in order the set position command can work correctly.
