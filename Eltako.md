@@ -174,3 +174,6 @@ rorg = 0xF6
 func = 0x02
 type = 0x01
 ```
+# FJ62 and TF61J
+Both `eltako/fj62` and `eltako/tf61j` are available.
+Once device is created, shut_time must be set in order the set position command can work correctly.
