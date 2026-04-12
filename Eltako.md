@@ -176,4 +176,11 @@ type = 0x01
 ```
 # FJ62 and TF61J
 Both `eltako/fj62` and `eltako/tf61j` are available.
+
+```
+[myFJ62]
+address = 0xXXXXXXXX
+model = eltako/fj62
+sender = 0xFFXXXXXX # base id of your EnOcean transceiver + unique offset
+```
 Once device is created, `shut_time` entity must be set with the time it took to completly shut the cover. This is mandatory in order the set position command can work correctly.
