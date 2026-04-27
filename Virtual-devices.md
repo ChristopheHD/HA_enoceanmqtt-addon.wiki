@@ -1,5 +1,5 @@
-From version 0.1.24, support for virtual devices has been added so that HA can now act as one or more virtual devices, typically a rocker switch such as F6-02-01.  
-For example, considering your Base ID is 0xFFDA5580 and you want HA to emulate 2 rocker switches like F6-02-01, you can add in your device file:
+# Usage
+The app can act as one or more virtual devices, meaning it can emulate a device. For example, considering your Base ID is 0xFFDA5580 and you want HA to emulate 2 rocker switches like F6-02-01, you can add in your device file:
 ```
 [myEmulatedRocker1]
 address = 0xFFFFFFFF
@@ -21,3 +21,10 @@ virtual = 1
 `virtual` is used to indicate that this is a virtual device so that it is mapped to control entities (switch, button, select, etc.) instead of status entities (binary_sensor, sensor, etc.).  
 
 Visit [Finding your EnOcean transceiver Base ID](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Finding-your-EnOcean-transceiver-Base-ID) to know how to retrieve your EnOcean transceiver's Base ID.
+
+# Supported virtual devices
+List of supported virtual devices:
+* A5-07-01
+* A5-10-06
+* F6-02-01
+* F6-02-02
