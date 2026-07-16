@@ -12,3 +12,4 @@
   - [[Nodon]]
 - [[Troubleshoot]]
 - [[Contributing]]
+- [[Other-Home-Assistant-EnOcean-integrations]]
