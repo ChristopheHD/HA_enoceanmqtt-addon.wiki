@@ -1,3 +1,4 @@
+Ordered by active installations. Integrations with no usage and older than 1 year does not appear in this table.
 | Name | Type | Active installations | Device compatibility | User Interface configuration | Comment(s) |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | [Home Assistant official integration](https://www.home-assistant.io/integrations/enocean/) | Integration | ![downloads](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=%20&suffix=%20&cacheSeconds=15600&url=https://analytics.home-assistant.io/data.json&query=$.current.integrations.enocean) | 60 EEP | ❌ | No teach-in. Currently being redeveloped by Henning Kerstan ([Discord](https://discord.com/channels/330944238910963714/1470399405768052969)) |
