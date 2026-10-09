@@ -161,6 +161,7 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
     <li>&#9744; fdg14</li>
     <li>&#9745; fhd60sb</li>
     <li>&#9744; fj62</li>
+    <li>&#9744; fl62</li>
     <li>&#9745; fld61</li>
     <li>&#9745; fr62</li>
     <li>&#9744; fsb14</li> 
