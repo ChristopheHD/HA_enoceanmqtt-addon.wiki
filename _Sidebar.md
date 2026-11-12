@@ -3,6 +3,7 @@
 - [[Usage]]
   - [[Normal Usage]]
   - [[Pairing your device]]
+  - [[Secure devices]]
   - [[Finding your device ID]]
   - [[Finding your EnOcean transceiver Base ID]]
   - [[Virtual devices]]
