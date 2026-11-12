@@ -124,6 +124,9 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
     <li>&#9745; D2-14-30</li>
     <li>&#9745; D2-14-41</li>
   </ul></blockquote></details>
+  <details><summary>30 <i>Floor Heating Controls and Automated Meter Reading</i></summary><blockquote><ul>
+    <li>&#9745; D2-30-00</li>
+  </ul></blockquote></details>
   <details><summary>50 <i>(Heat Recovery Ventilation)</i></summary><blockquote><ul>
     <li>&#9745; D2-50-00</li>
     <li>&#9744; D2-50-01</li>
