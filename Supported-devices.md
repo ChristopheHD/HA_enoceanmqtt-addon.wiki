@@ -189,6 +189,7 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
 <details open><summary>Afriso</summary><blockquote>
   <ul>  
     <li>&#9744; FT</li>
+    <li>&#9744; FTF</li>
   </ul></details>
 <details open><summary>Nodon</summary><blockquote>
   <ul>  
@@ -201,6 +202,10 @@ Workaround: define a virtual button and pair it directly to the drive. That way 
 <details open><summary>Lunos</summary><blockquote>
   <ul>  
     <li>&#9745; UNI_EO</li>
+  </ul></details>
+<details open><summary>Leviton</summary><blockquote>
+  <ul>  
+    <li>&#9744; WSP20-9D0</li>
   </ul></details>
 
 **Note**: If your device is not supported yet, please feel free to ask me for adding your device through the discussion panel. Or feel free to add it to *__`mapping.yaml`__* and make a pull request (see [adding new devices](https://github.com/ChristopheHD/HA_enoceanmqtt-addon/wiki/Contributing) for more details).
